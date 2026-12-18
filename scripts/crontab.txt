@@ -1,0 +1,3 @@
+*/5 * * * * /home/ec2-user/scripts/healthcheck.sh
+0 2 * * * /home/ec2-user/scripts/logcleanup.sh
+0 3 * * * /home/ec2-user/scripts/backup.sh
